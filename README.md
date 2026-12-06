@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  <a href="https://abdulrafy-dev.vercel.app"><img src="./assets/btn-portfolio.svg" height="42" alt="Visit Portfolio" /></a>
+  <a href="https://abdulrafy-dev.vercel.app"><img src="./assets/btn-portfolio.svg" height="36" alt="Visit Portfolio" /></a>
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/abdul-rafy-b11829315"><img src="./assets/btn-linkedin.svg" height="36" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="mailto:abdulrafykz@gmail.com"><img src="./assets/btn-email.svg" height="36" alt="Email" /></a>&nbsp;&nbsp;<a href="https://instagram.com/rafy_kzz"><img src="./assets/btn-instagram.svg" height="36" alt="Instagram" /></a>
+  <a href="https://linkedin.com/in/abdul-rafy-b11829315"><img src="./assets/btn-linkedin.svg" height="32" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="mailto:abdulrafykz@gmail.com"><img src="./assets/btn-email.svg" height="32" alt="Email" /></a>&nbsp;&nbsp;<a href="https://instagram.com/rafy_kzz"><img src="./assets/btn-instagram.svg" height="32" alt="Instagram" /></a>
 </p>
