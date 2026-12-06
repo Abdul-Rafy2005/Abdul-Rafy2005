@@ -9,16 +9,9 @@
 </p>
 
 <p align="center">
-  <a href="https://abdulrafy-dev.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-abdulrafy--dev.vercel.app-D63848?style=flat-square&labelColor=0D1117" alt="Portfolio"/>
-  </a>
-  <a href="https://linkedin.com/in/abdul-rafy-b11829315">
-    <img src="https://img.shields.io/badge/LinkedIn-Abdul%20Rafy-161B22?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:abdulrafykz@gmail.com">
-    <img src="https://img.shields.io/badge/Email-abdulrafykz%40gmail.com-161B22?style=flat-square&logo=gmail&logoColor=D63848" alt="Email"/>
-  </a>
-  <a href="https://instagram.com/rafy_kzz">
-    <img src="https://img.shields.io/badge/Instagram-%40rafy__kzz-161B22?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
+  <a href="https://abdulrafy-dev.vercel.app"><img src="./assets/btn-portfolio.svg" height="42" alt="Visit Portfolio" /></a>
+</p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/abdul-rafy-b11829315"><img src="./assets/btn-linkedin.svg" height="36" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="mailto:abdulrafykz@gmail.com"><img src="./assets/btn-email.svg" height="36" alt="Email" /></a>&nbsp;&nbsp;<a href="https://instagram.com/rafy_kzz"><img src="./assets/btn-instagram.svg" height="36" alt="Instagram" /></a>
 </p>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="106" height="36" viewBox="0 0 106 36">
+  <rect width="106" height="36" rx="8" fill="#161B22"/>
+  <rect x="0.5" y="0.5" width="105" height="35" rx="7.5" fill="none" stroke="#30363D"/>
+  <path d="M23 12.5H13a1.5 1.5 0 0 0-1.5 1.5v8a1.5 1.5 0 0 0 1.5 1.5h10a1.5 1.5 0 0 0 1.5-1.5v-8a1.5 1.5 0 0 0-1.5-1.5zm0 2.4-5 3.2-5-3.2V14l5 3.1 5-3.1v.9z" fill="#FF4D5A"/>
+  <text x="64" y="22.5" text-anchor="middle" fill="#E6EDF3" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600">Email</text>
+</svg>
